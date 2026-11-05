@@ -221,11 +221,11 @@ const login = async (req, res) => {
     const accessToken = generateAccessToken(user._id, session._id);
 
     const cookieOptions = {
-      httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
-      sameSite: "strict",
-      path: "/",
-    };
+  httpOnly: true,
+  secure: process.env.NODE_ENV === "production",
+  sameSite: process.env.NODE_ENV === "production" ? "none" : "strict",
+  path: "/",
+};
 
     // 9. Store refresh token in HTTP-only cookie
     res.cookie("refreshToken", refreshToken, {
@@ -593,12 +593,11 @@ const refresh = async (req, res) => {
 
     // 10. Set both rotated tokens as HTTP-only cookies.
     const cookieOptions = {
-      httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
-      sameSite: "strict",
-      path: "/",
-    };
-
+  httpOnly: true,
+  secure: process.env.NODE_ENV === "production",
+  sameSite: process.env.NODE_ENV === "production" ? "none" : "strict",
+  path: "/",
+};
     res.cookie("refreshToken", newRefreshToken, {
       ...cookieOptions,
       maxAge: 7 * 24 * 60 * 60 * 1000,
