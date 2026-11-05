@@ -636,7 +636,7 @@ const uploadMyProfileImage = async (req, res) => {
       });
     }
 
-    const image = `${req.protocol}://${req.get("host")}/uploads/doctors/${req.file.filename}`;
+    const image = `${process.env.APP_URL.replace(/\/$/, "")}/uploads/doctors/${req.file.filename}`;
 
     const doctor = await Doctor.findOneAndUpdate(
       { user: req.user._id },
