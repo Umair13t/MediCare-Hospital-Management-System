@@ -9,7 +9,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Login from "./pages/Login";
 import Register from "./pages/Register";
-import NotFound from "./pages/NotFound";
+import NotFound from "./pages/Notfound";
 import DoctorsPage from "./pages/DoctorsPage";
 import DoctorDetails from "./pages/DoctorDetails";
 import ServicesPage from "./pages/ServicesPage";
