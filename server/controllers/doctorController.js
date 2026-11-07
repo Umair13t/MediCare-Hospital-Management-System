@@ -636,7 +636,14 @@ const uploadMyProfileImage = async (req, res) => {
       });
     }
 
-    const image = `${process.env.APP_URL.replace(/\/$/, "")}/uploads/doctors/${req.file.filename}`;
+    // const image = `${process.env.APP_URL.replace(/\/$/, "")}/uploads/doctors/${req.file.filename}`;
+    const apiUrl = process.env.API_URL;
+
+if (!apiUrl) {
+  throw new Error("API_URL is not configured");
+}
+
+const image = `${apiUrl.replace(/\/$/, "")}/uploads/doctors/${req.file.filename}`;
 
     const doctor = await Doctor.findOneAndUpdate(
       { user: req.user._id },
