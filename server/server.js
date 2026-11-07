@@ -30,6 +30,7 @@ const dashboardRoutes = require("./routes/dashboardRoutes");
 const notificationRoutes = require("./routes/notificationRoutes");
 
 const app = express();
+app.set("trust proxy", 1);
 const path = require("path");
 // connectDB();
 
