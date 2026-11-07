@@ -13,9 +13,9 @@ function AuthLayout({ children, footer, variant = "login" }) {
 
   return (
     // Page never shows a scrollbar, but can still scroll (invisibly) on very short screens
-    <div className="fixed inset-0 overflow-y-auto bg-slate-200 [scrollbar-width:none] lg:overflow-hidden dark:bg-gray-950 [&::-webkit-scrollbar]:hidden">
+    <div className="fixed inset-0 overflow-y-auto bg-slate-200 [scrollbar:none] lg:overflow-hidden dark:bg-gray-950 [&::-webkit-scrollbar]:hidden">
       <div className="flex min-h-full items-center justify-center p-5 sm:p-10 lg:h-full lg:p-16 xl:p-20">
-        <div className="relative grid w-full max-w-[960px] grid-cols-1 overflow-hidden rounded-3xl bg-white shadow-2xl ring-1 ring-black/5 lg:h-[min(660px,calc(100vh-100px))] lg:grid-cols-2 lg:grid-rows-[minmax(0,1fr)] dark:bg-gray-900 dark:ring-white/10">
+        <div className="relative grid w-full max-w-240 grid-cols-1 overflow-hidden rounded-3xl bg-white shadow-2xl ring-1 ring-black/5 lg:h-[min(660px,calc(100vh-100px))] lg:grid-cols-2 lg:grid-rows-[minmax(0,1fr)] dark:bg-gray-900 dark:ring-white/10">
           {/* THEME TOGGLE */}
           <button
             type="button"
@@ -33,7 +33,7 @@ function AuthLayout({ children, footer, variant = "login" }) {
           </Link>
 
           {/* LEFT: FORM */}
-          <div className="flex min-h-0 min-w-0 flex-col bg-gradient-to-br from-gray-50 via-blue-50/60 to-blue-100/70 px-6 py-7 sm:px-10 sm:py-8 lg:px-12 lg:py-8 dark:from-gray-900 dark:via-gray-900 dark:to-blue-950/60">
+          <div className="flex min-h-0 min-w-0 flex-col bg-linear-to-br from-gray-50 via-blue-50/60 to-blue-100/70 px-6 py-7 sm:px-10 sm:py-8 lg:px-12 lg:py-8 dark:from-gray-900 dark:via-gray-900 dark:to-blue-950/60">
             <Link
               to="/"
               className="inline-flex w-fit items-center gap-2 rounded-full border border-gray-300 bg-white/60 px-4 py-1.5 text-xs font-semibold text-gray-800 backdrop-blur dark:border-gray-700 dark:bg-gray-800/60 dark:text-white"
@@ -43,7 +43,7 @@ function AuthLayout({ children, footer, variant = "login" }) {
             </Link>
 
             {/* Centered content; scrolls invisibly only if the screen is too short */}
-            <div className="min-h-0 flex-1 overflow-y-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+            <div className="min-h-0 flex-1 overflow-y-auto [scrollbar:none] [&::-webkit-scrollbar]:hidden">
               <div className="flex min-h-full items-center justify-center py-6">
                 <div className="w-full max-w-sm">{children}</div>
               </div>

@@ -21,10 +21,6 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { NavLink, Outlet, useLocation, useNavigate } from "react-router-dom";
 import useTheme from "../../hooks/useTheme";
 
-/* ------------------------------------------------------------------ */
-/* ⚙️  Settings you may need to change for your project                 */
-/* ------------------------------------------------------------------ */
-
 const ROUTES = {
   dashboard: "/admin-dashboard",
   login: "/login",
@@ -257,7 +253,7 @@ function AdminLayout() {
     <div className="flex h-dvh overflow-hidden bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-gray-100">
       <a
         href="#main"
-        className="sr-only z-[70] rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
+        className="sr-only z-70 rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white focus:not-sr-only focus:fixed focus:left-4 focus:top-4"
       >
         Skip to content
       </a>
@@ -278,10 +274,26 @@ function AdminLayout() {
           sidebarOpen ? "translate-x-0" : "-translate-x-full"
         }`}
       >
-        <div className="flex h-[76px] shrink-0 items-center justify-between gap-3 border-b border-gray-200 px-5 dark:border-gray-800">
+        <div className="flex h-19 shrink-0 items-center justify-between gap-3 border-b border-gray-200 px-5 dark:border-gray-800">
           <div className="flex items-center gap-3">
             <div className="grid h-10 w-10 place-items-center rounded-xl bg-blue-600 text-white">
-              <Activity size={20} aria-hidden="true" />
+              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-linear-to-br from-[#102F50] to-[#071629] shadow-md shadow-blue-900/20">
+  <svg
+    viewBox="0 0 64 64"
+    className="h-8 w-8"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M9 48V19H17L32 36L47 19H55V48H46V32L32 47L18 32V48H9Z"
+      fill="white"
+    />
+    <path
+      d="M44 7H51V14H58V21H51V28H44V21H37V14H44V7Z"
+      fill="#36D6C5"
+    />
+  </svg>
+</div>
             </div>
             <div>
               <p className="text-base font-bold leading-tight">MediCare</p>
@@ -368,7 +380,7 @@ function AdminLayout() {
 
       {/* ------------------------------ Content ------------------------------ */}
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="flex h-[76px] shrink-0 items-center justify-between gap-3 border-b border-gray-200 bg-white px-4 dark:border-gray-800 dark:bg-gray-950 sm:px-6">
+        <header className="flex h-19 shrink-0 items-center justify-between gap-3 border-b border-gray-200 bg-white px-4 dark:border-gray-800 dark:bg-gray-950 sm:px-6">
           <div className="flex min-w-0 items-center gap-3">
             <button
               type="button"

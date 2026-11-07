@@ -161,9 +161,25 @@ function PatientSidebar({ isOpen, setIsOpen }) {
             onClick={close}
             className="flex items-center gap-2.5 rounded-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600"
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-blue-600 text-white">
-              <HeartPulse size={20} aria-hidden="true" />
-            </span>
+            
+<span className="relative flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl bg-linear-to-br from-[#102F50] to-[#071629] shadow-md shadow-blue-900/20">
+  <svg
+    viewBox="0 0 64 64"
+    className="h-8 w-8"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <path
+      d="M9 48V19H17L32 36L47 19H55V48H46V32L32 47L18 32V48H9Z"
+      fill="white"
+    />
+    <path
+      d="M44 7H51V14H58V21H51V28H44V21H37V14H44V7Z"
+      fill="#36D6C5"
+    />
+  </svg>
+</span>
+
             <span className="leading-tight">
               <span className="block text-base font-semibold text-slate-900 dark:text-white">
                 {BRAND.name}

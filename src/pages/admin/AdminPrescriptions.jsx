@@ -105,7 +105,7 @@ function Field({ label, value }) {
   return (
     <div className="min-w-0">
       <dt className="text-xs font-medium text-gray-500 dark:text-gray-400">{label}</dt>
-      <dd className="mt-1 break-words text-sm font-medium text-gray-900 dark:text-white">{value || "—"}</dd>
+      <dd className="mt-1 wrap-break-words text-sm font-medium text-gray-900 dark:text-white">{value || "—"}</dd>
     </div>
   );
 }
@@ -505,7 +505,7 @@ function AdminPrescriptions() {
             )}
 
             <div className="overflow-x-auto">
-              <table className="w-full min-w-[780px] text-left text-sm">
+              <table className="w-full min-w-195 text-left text-sm">
                 <thead className="bg-gray-50 text-xs uppercase tracking-wider text-gray-500 dark:bg-gray-900 dark:text-gray-400">
                   <tr>
                     <th scope="col" className="px-5 py-3.5 font-semibold">Patient</th>
@@ -541,7 +541,7 @@ function AdminPrescriptions() {
                           </p>
                         </td>
 
-                        <td className="max-w-[14rem] px-3 py-4">
+                        <td className="max-w-56 px-3 py-4">
                           <p className="line-clamp-2 text-gray-900 dark:text-white">{rx?.diagnosis || "Not recorded"}</p>
                         </td>
 
@@ -551,7 +551,7 @@ function AdminPrescriptions() {
                             {medicines.length} {medicines.length === 1 ? "medicine" : "medicines"}
                           </span>
                           {medicines[0]?.name && (
-                            <p className="mt-1.5 max-w-[11rem] truncate text-xs text-gray-500 dark:text-gray-400">
+                            <p className="mt-1.5 max-w-44 truncate text-xs text-gray-500 dark:text-gray-400">
                               {medicines[0].name}
                               {medicines.length > 1 ? ` + ${medicines.length - 1} more` : ""}
                             </p>
@@ -679,7 +679,7 @@ function AdminPrescriptions() {
                 ].map(([label, value]) => (
                   <div key={label}>
                     <h4 className="mb-1.5 text-sm font-semibold text-gray-900 dark:text-white">{label}</h4>
-                    <div className="whitespace-pre-wrap break-words rounded-xl border border-gray-200 bg-gray-50 p-4 text-sm leading-6 text-gray-700 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-300">
+                    <div className="whitespace-pre-wrap wrap-break-words rounded-xl border border-gray-200 bg-gray-50 p-4 text-sm leading-6 text-gray-700 dark:border-gray-800 dark:bg-gray-900 dark:text-gray-300">
                       {value?.trim() || "No information recorded."}
                     </div>
                   </div>
@@ -708,7 +708,7 @@ function AdminPrescriptions() {
                             {medicineDetails(m) || "Dosage details unavailable"}
                           </p>
                           {m?.instructions && (
-                            <p className="mt-2 whitespace-pre-wrap break-words text-sm text-gray-500 dark:text-gray-400">
+                            <p className="mt-2 whitespace-pre-wrap wrap-break-words text-sm text-gray-500 dark:text-gray-400">
                               Instructions: {m.instructions}
                             </p>
                           )}
@@ -777,7 +777,7 @@ function AdminPrescriptions() {
       {toast && (
         <div
           role="status"
-          className={`fixed bottom-6 right-6 z-[70] flex max-w-sm items-start gap-2 rounded-xl px-4 py-3 text-sm font-medium text-white shadow-lg ${
+          className={`fixed bottom-6 right-6 z-70 flex max-w-sm items-start gap-2 rounded-xl px-4 py-3 text-sm font-medium text-white shadow-lg ${
             toast.type === "error" ? "bg-red-600" : "bg-gray-900 dark:bg-gray-700"
           }`}
         >
