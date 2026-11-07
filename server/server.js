@@ -31,7 +31,6 @@ const notificationRoutes = require("./routes/notificationRoutes");
 
 const app = express();
 const path = require("path");
-
 // connectDB();
 
 app.use(
@@ -41,7 +40,6 @@ app.use(
     },
   })
 );
-app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
 app.use(
   cors({
