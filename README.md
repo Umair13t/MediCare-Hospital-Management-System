@@ -285,8 +285,8 @@ VITE_GOOGLE_CLIENT_ID=your_google_client_id
 
 ## 👤 Author
 
-**YOUR NAME**
-GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
+**Umair**
+GitHub: Umair13t(https://github.com/YOUR_GITHUB_USERNAME)
 
 ---
 
