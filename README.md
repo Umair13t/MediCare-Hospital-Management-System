@@ -286,7 +286,7 @@ VITE_GOOGLE_CLIENT_ID=your_google_client_id
 ## 👤 Author
 
 **Umair**
-GitHub: Umair13t(https://github.com/YOUR_GITHUB_USERNAME)
+GitHub: Umair Akbar(https://github.com/Umair13t)
 
 ---
 
